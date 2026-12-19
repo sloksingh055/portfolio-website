@@ -1,0 +1,28 @@
+:root{--bg:#0b1020;--card:#151b33;--text:#eef2ff;--muted:#a5b4fc;--accent:#38bdf8;--accent2:#a78bfa}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 20% 0%,#1e293b,var(--bg));color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 6%;background:rgba(11,16,32,.85);backdrop-filter:blur(10px)}
+.nav nav a{margin-left:20px;color:var(--text)}
+.logo{font-weight:800;color:var(--text)}
+main{max-width:1000px;margin:auto;padding:40px 20px}
+.hero{text-align:center;padding:70px 10px}
+.badge{display:inline-block;padding:4px 14px;border:1px solid var(--accent2);border-radius:999px;color:var(--muted)}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);margin:16px 0}
+.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.typing{font-size:1.25rem;color:var(--muted);min-height:2em}
+.cursor{animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.buttons{margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:10px 22px;border:1px solid var(--accent);border-radius:999px;color:var(--text)}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#0b1020;font-weight:700}
+.card,.project{background:var(--card);border:1px solid #263056;border-radius:16px;padding:24px;margin:24px 0}
+h2{margin:28px 0 14px}
+.tags span{display:inline-block;background:#1e2a52;padding:6px 14px;border-radius:999px;margin:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.project{margin:0;transition:transform .2s}
+.project:hover{transform:translateY(-4px)}
+.reveal{opacity:0;transform:translateY(16px);transition:.6s}
+.reveal.visible{opacity:1;transform:none}
+footer{text-align:center;color:var(--muted);padding:30px}
